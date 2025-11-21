@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: url("img1.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Oscurece para que se vea elegante y varonil */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(2px);
+    z-index: -1;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    margin: 60px auto;
+    gap: 40px;
+}
+
+.tarjeta {
+    background: rgba(20, 20, 20, 0.75);
+    padding: 30px;
+    border-radius: 15px;
+    color: #e0e0e0;
+    width: 60%;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+    border-left: 5px solid #1e90ff;
+}
+
+.titulo {
+    font-size: 32px;
+    color: #1e90ff;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.dato {
+    font-size: 20px;
+    margin: 12px 0;
+    transition: 0.4s ease;
+}
+
+/* Efecto hover elegante */
+.hover:hover {
+    color: #1e90ff;
+    transform: translateX(8px);
+    cursor: pointer;
+}
+
+.imagen-lado img {
+    width: 280px;
+    height: auto;
+    border-radius: 15px;
+    border: 3px solid #1e90ff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+    transition: 0.4s ease;
+}
+
+/* Efecto hover en la imagen */
+.imagen-lado img:hover {
+    transform: scale(1.07);
+}
